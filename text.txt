@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Kava - Your Smart Wallet & Trusted Local Companion</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header">
+    <h1 class="logo">Kava</h1>
+    <p class="tagline">Your Smart Wallet & Trusted Local Companion</p>
+    <div class="cta-buttons">
+      <button class="btn btn-terra">Get Started</button>
+      <button class="btn btn-sage">Explore Features</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Problem Statement -->
+    <section class="problem-statement">
+      <div class="photo"></div>
+      <div class="text-block">
+        <h2>Why Kava?</h2>
+        <p>Teens and families often face budgeting challenges, expense conflicts, and fraud risks. Kava simplifies money management and keeps you safe.</p>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section class="features">
+      <h2>Features</h2>
+      <div class="feature-cards">
+        <div class="card">
+          <h3>Smart Budget Manager</h3>
+          <p>Track and optimize your spending smartly.</p>
+        </div>
+        <div class="card">
+          <h3>Group Expense Splitter</h3>
+          <p>Easily split bills and gifts with friends.</p>
+        </div>
+        <div class="card">
+          <h3>Fraud Protection Shield</h3>
+          <p>Keep your transactions safe and secure.</p>
+        </div>
+        <div class="card">
+          <h3>Interactive Assistant</h3>
+          <p>Get instant help with budgeting and spending.</p>
+        </div>
+        <div class="card">
+          <h3>Unified Wallet</h3>
+          <p>Manage all your payment sources in one place.</p>
+        </div>
+        <div class="card">
+          <h3>Local Partnerships & Weekly Challenges</h3>
+          <p>Earn rewards by shopping with UAE's top stores.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2025 Kava. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

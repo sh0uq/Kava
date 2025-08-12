@@ -1,0 +1,9 @@
+// Simple example: button clicks log messages (can expand later)
+
+document.querySelector('.btn-terra').addEventListener('click', () => {
+  alert('Get Started button clicked! Feature coming soon.');
+});
+
+document.querySelector('.btn-sage').addEventListener('click', () => {
+  alert('Explore Features button clicked! Feature coming soon.');
+});

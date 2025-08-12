@@ -1,0 +1,140 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Lato', sans-serif;
+  background-color: #F9F7F1; /* creamy ivory */
+  color: #7A8F99; /* dusty blue-gray */
+  line-height: 1.6;
+  padding: 20px;
+}
+
+.header {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 3rem;
+  color: #C2A14F; /* warm gold */
+  text-shadow: 0 0 8px #C2A14F88;
+}
+
+.tagline {
+  font-size: 1.25rem;
+  color: #8A9A5B; /* sage green */
+  margin-top: 8px;
+}
+
+.cta-buttons {
+  margin-top: 20px;
+}
+
+.btn {
+  border: none;
+  padding: 12px 24px;
+  font-size: 1rem;
+  cursor: pointer;
+  border-radius: 8px;
+  margin: 0 10px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  color: white;
+}
+
+.btn-terra {
+  background-color: #D9822B; /* soft terracotta */
+}
+
+.btn-terra:hover {
+  background-color: #c36e20;
+  box-shadow: 0 0 10px #D9822BAA;
+}
+
+.btn-sage {
+  background-color: #8A9A5B; /* sage green */
+}
+
+.btn-sage:hover {
+  background-color: #7a8548;
+  box-shadow: 0 0 10px #8A9A5BAA;
+}
+
+.problem-statement {
+  display: flex;
+  align-items: center;
+  margin: 60px 0;
+  gap: 40px;
+}
+
+.photo {
+  flex: 1;
+  background-image: url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=600&q=80');
+  background-size: cover;
+  background-position: center;
+  height: 300px;
+  border-radius: 20px;
+  box-shadow: 0 4px 8px #ccc;
+}
+
+.text-block {
+  flex: 1;
+}
+
+.text-block h2 {
+  font-family: 'Playfair Display', serif;
+  color: #C2A14F;
+  font-size: 2rem;
+  margin-bottom: 15px;
+}
+
+.features {
+  margin-bottom: 80px;
+}
+
+.features h2 {
+  font-family: 'Playfair Display', serif;
+  color: #8A9A5B;
+  font-size: 2rem;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.feature-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: rgba(249, 247, 241, 0.8);
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: 0 0 12px rgba(194, 161, 79, 0.2);
+  transition: all 0.3s ease;
+  cursor: default;
+}
+
+.card:hover {
+  box-shadow: 0 0 18px #C2A14F;
+  transform: translateY(-5px);
+}
+
+.card h3 {
+  font-family: 'Playfair Display', serif;
+  color: #C2A14F;
+  margin-bottom: 10px;
+}
+
+.footer {
+  text-align: center;
+  padding: 20px;
+  color: #8A9A5B;
+  font-size: 0.9rem;
+  border-top: 1px solid #ddd;
+}
